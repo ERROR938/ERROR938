@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=error938&label=Profile%20views&color=0e75b6&style=flat" alt="error938" /> </p>
 
-- 🔭 I’m currently working on [Eryzion FA](https://discord.gg/NvzkrNu2QU)
-
 - 🌱 I’m currently learning **ReactJS**
 
 <h3 align="left">Connect with me:</h3>
